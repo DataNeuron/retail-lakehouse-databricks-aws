@@ -1,0 +1,17 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+.env
+kaggle.json
+__pycache__/
+.venv/
+*.key
+*.pem
+*.egg-info/
+dist/
+.DS_Store
+Thumbs.db
+*.ipynb_checkpoints
