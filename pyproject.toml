@@ -1,0 +1,18 @@
+[project]
+name = "titan-2a"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.42.84",
+    "databricks-sdk>=0.102.0",
+    "databricks-sql-connector>=4.2.5",
+    "langchain>=1.2.15",
+    "langchain-aws>=1.4.3",
+    "langgraph>=1.1.6",
+    "mlflow>=3.10.1",
+    "networkx>=3.6.1",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+]

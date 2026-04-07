@@ -5,8 +5,8 @@ AI-First Retail Lakehouse Platform on Databricks + AWS.
 Dataset: Kaggle Online Retail II (1.06M rows, UK e-commerce 2009-2011).
 
 ## Workspace
-- Databricks: https://adb-7474658083919371.11.azuredatabricks.net
-- Workspace ID: 7474658083919371
+- Databricks: https://dbc-ec0eb12b-2a08.cloud.databricks.com
+- Workspace ID: 7474653883368233
 - AWS Region: us-east-1
 - Working dir: E:\AI Architect projects\project titan\Databricks\titan-2a
 
