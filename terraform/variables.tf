@@ -9,11 +9,6 @@ variable "databricks_host" {
   type        = string
 }
 
-variable "databricks_token" {
-  description = "Databricks PAT token"
-  type        = string
-  sensitive   = true
-}
 
 variable "environment" {
   description = "Deployment environment"
