@@ -1,0 +1,29 @@
+{
+  "name": "titan-2a-phase1-pipeline",
+  "catalog": "retail_sales",
+  "target": "gold",
+  "libraries": [
+    {
+      "notebook": {
+        "path": "/Users/shanmukhaeeti9@gmail.com/titan-2a/notebooks/dlt/01_dlt_silver"
+      }
+    },
+    {
+      "notebook": {
+        "path": "/Users/shanmukhaeeti9@gmail.com/titan-2a/notebooks/dlt/02_dlt_gold"
+      }
+    },
+    {
+      "notebook": {
+        "path": "/Users/shanmukhaeeti9@gmail.com/titan-2a/notebooks/dlt/03_knowledge_pipeline"
+      }
+    }
+  ],
+  "configuration": {
+    "pipelines.enableTrackHistory": "true"
+  },
+  "development": true,
+  "continuous": false,
+  "photon": false,
+  "channel": "CURRENT"
+}
